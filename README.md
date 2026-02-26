@@ -1,0 +1,1 @@
+# lab1arquitectura2026
